@@ -1,0 +1,212 @@
+[
+  {
+    "id": "p1-01",
+    "part": 1,
+    "topic": "Hometown",
+    "text": "Where is your hometown?",
+    "sampleAnswer": "I come from a mid-sized city in the south of China. It is famous for its food streets and old riverside houses, and it has grown a lot over the past ten years."
+  },
+  {
+    "id": "p1-02",
+    "part": 1,
+    "topic": "Hometown",
+    "text": "What do you like most about your hometown?",
+    "sampleAnswer": "What I like best is how walkable the old town is. You can wander around for an hour and never need a bus, and there is always a small noodle shop around the corner."
+  },
+  {
+    "id": "p1-03",
+    "part": 1,
+    "topic": "Study",
+    "text": "Do you work or are you a student?",
+    "sampleAnswer": "I am a student at the moment. I am majoring in computer science, and I am in my final year, so most of my time goes into my graduation project."
+  },
+  {
+    "id": "p1-04",
+    "part": 1,
+    "topic": "Study",
+    "text": "What part of your studies do you enjoy most?",
+    "sampleAnswer": "I enjoy the project work far more than the exams. Building something from scratch and watching it actually run is much more rewarding than memorising notes."
+  },
+  {
+    "id": "p1-05",
+    "part": 1,
+    "topic": "Free time",
+    "text": "What do you usually do in your free time?",
+    "sampleAnswer": "I usually go for a long walk with a podcast on. It is a cheap way to clear my head, and I find I come up with better ideas when I am moving."
+  },
+  {
+    "id": "p1-06",
+    "part": 1,
+    "topic": "Free time",
+    "text": "Do you prefer to spend your free time alone or with friends?",
+    "sampleAnswer": "It depends on the week, honestly. After a busy stretch I need a quiet afternoon on my own, but by the weekend I am usually keen to meet a couple of friends."
+  },
+  {
+    "id": "p1-07",
+    "part": 1,
+    "topic": "Music",
+    "text": "What kind of music do you like?",
+    "sampleAnswer": "I am mostly into acoustic folk. I like how stripped back it is, and the lyrics usually matter more than the production."
+  },
+  {
+    "id": "p1-08",
+    "part": 1,
+    "topic": "Music",
+    "text": "Has the music you listen to changed since you were younger?",
+    "sampleAnswer": "Definitely. As a teenager I only listened to whatever was on the charts, but these days I care much more about the songwriting than about what is popular."
+  },
+  {
+    "id": "p1-09",
+    "part": 1,
+    "topic": "Technology",
+    "text": "How often do you use a mobile phone?",
+    "sampleAnswer": "Far too often, to be honest. I use it for class notes, messages and maps all day, and I have started leaving it in another room when I need to concentrate."
+  },
+  {
+    "id": "p1-10",
+    "part": 1,
+    "topic": "Technology",
+    "text": "Is there any technology you find difficult to use?",
+    "sampleAnswer": "Anything with too many settings tends to confuse me. I would rather have three clear buttons than a menu with forty options."
+  },
+  {
+    "id": "p1-11",
+    "part": 1,
+    "topic": "Food",
+    "text": "Do you enjoy cooking?",
+    "sampleAnswer": "I do, but only simple things. I can put together a decent stir-fry or a bowl of noodles, and cooking at home saves me a surprising amount of money."
+  },
+  {
+    "id": "p1-12",
+    "part": 1,
+    "topic": "Weather",
+    "text": "What kind of weather do you like best?",
+    "sampleAnswer": "I like crisp autumn days, when it is sunny but cool enough to wear a jacket. Summer here is so humid that even standing still makes you sweat."
+  },
+  {
+    "id": "p2-01",
+    "part": 2,
+    "topic": "A place",
+    "text": "Describe a place you like to spend time in. You should say where it is, how often you go there, what you do there, and explain why you like it.",
+    "sampleAnswer": "The place I want to talk about is a small public library about ten minutes from my flat. I go there maybe twice a week, usually in the late afternoon when I cannot focus at home. I normally take a window seat on the second floor, work through whatever I have been putting off, and then read for half an hour before I leave. The reason I like it so much is that it is the only place in my week that is completely quiet and completely free. Nobody expects a reply from me there, so my attention actually stays in one place. It sounds like a small thing, but that half an hour has become the part of the week I look forward to most."
+  },
+  {
+    "id": "p2-02",
+    "part": 2,
+    "topic": "A person",
+    "text": "Describe a person who has influenced you. You should say who this person is, how you know them, what they did, and explain how they influenced you.",
+    "sampleAnswer": "The person I would like to describe is my first programming teacher at university. I met her in my first semester, when I was convinced I had chosen the wrong subject. What she did was quite simple. Instead of telling me the answers, she sat next to me for an hour every week and asked questions until I worked things out myself. That changed how I approach problems. I stopped waiting to be rescued and started treating being stuck as a normal part of the work. Five years later I still hear her voice asking me what I have already tried."
+  },
+  {
+    "id": "p2-03",
+    "part": 2,
+    "topic": "An event",
+    "text": "Describe a memorable journey you have taken. You should say where you went, who you went with, what happened, and explain why it was memorable.",
+    "sampleAnswer": "I would like to talk about a train trip I took two summers ago. I travelled from the east coast to a mountain town in the west with two close friends, and the journey itself took about twenty hours. Nothing dramatic happened. We played cards, shared snacks and watched the landscape change from flat fields to steep green valleys. It was memorable because of how unhurried it was. We had nowhere to be and nothing to do, and I had not felt that relaxed in years. I still think about that trip whenever I feel like my days are too scheduled."
+  },
+  {
+    "id": "p2-04",
+    "part": 2,
+    "topic": "An object",
+    "text": "Describe something you own that is important to you. You should say what it is, how long you have had it, how you use it, and explain why it matters to you.",
+    "sampleAnswer": "The thing I would describe is an old film camera that my grandmother gave me. I have had it for about six years now, and I take it out maybe once a month to shoot a roll of black and white film. Using it is slow and slightly annoying, which is exactly why I like it. I have to think about each shot and I cannot check the result immediately. It matters to me because it was hers, and because it forces me to pay attention in a way my phone never does."
+  },
+  {
+    "id": "p2-05",
+    "part": 2,
+    "topic": "A skill",
+    "text": "Describe a skill you would like to learn. You should say what the skill is, how you would learn it, how long you think it would take, and explain why you want to learn it.",
+    "sampleAnswer": "The skill I would most like to pick up is cooking properly, rather than the improvised version I manage now. I would probably start with a short evening course and then cook the same three or four dishes over and over until they are reliable. It would take a few months to feel confident, I imagine. The reason I want it is not really about food. I would like to be able to host people at home without panicking, and cooking well seems to be the simplest way to do that."
+  },
+  {
+    "id": "p2-06",
+    "part": 2,
+    "topic": "A habit",
+    "text": "Describe a good habit you have developed. You should say what the habit is, when you started it, how you keep it going, and explain how it helps you.",
+    "sampleAnswer": "The habit I would describe is writing down three things I finished at the end of each working day. I started it about a year ago, after a stretch where I felt busy all the time but could not say what I had actually done. I keep it going by making it extremely short, so it takes less than a minute and there is no real reason to skip it. It helps me because it turns a vague feeling of being behind into a concrete list. On bad days I can look at it and see that something moved forward."
+  },
+  {
+    "id": "p2-07",
+    "part": 2,
+    "topic": "A decision",
+    "text": "Describe a difficult decision you once made. You should say what the decision was, what the alternatives were, how you decided, and explain how you feel about it now.",
+    "sampleAnswer": "A difficult decision I made was to turn down a fairly well paid job offer in a big city. The alternative was to stay in my home town and work on a smaller project with much less money. In the end I chose the second option because I asked myself which choice I would regret in five years, and the answer was clear. I remember feeling nervous for weeks afterwards. Looking back, I still think it was the right call, mostly because of the people I met on that smaller project."
+  },
+  {
+    "id": "p2-08",
+    "part": 2,
+    "topic": "A place",
+    "text": "Describe a quiet place you visit to relax. You should say where it is, how you discovered it, what you do there, and explain why it helps you relax.",
+    "sampleAnswer": "The quiet place I would like to describe is the roof of my building, which sounds odd but works surprisingly well. I discovered it by accident one evening when the lift stopped on the wrong floor. I usually go up after dinner with a cup of tea and just sit for twenty minutes with no phone. It helps me relax because there is nothing to do up there and nothing to look at except the skyline. Once I am bored of the view, I find I am also bored of worrying."
+  },
+  {
+    "id": "p2-09",
+    "part": 2,
+    "topic": "An activity",
+    "text": "Describe an activity you do that makes you lose track of time. You should say what the activity is, how often you do it, what you enjoy about it, and explain why it absorbs you so completely.",
+    "sampleAnswer": "The activity that does this for me is drawing buildings, which I do most weekends at the moment. I take a small notebook and sketch the facades of streets I already know well. What I enjoy is that it is completely absorbing but not stressful, because nothing is at stake. I think it absorbs me so completely because I have to keep making small decisions about proportion and line, and there is no room left in my head for anything else."
+  },
+  {
+    "id": "p2-10",
+    "part": 2,
+    "topic": "A person",
+    "text": "Describe a friend you enjoy spending time with. You should say who they are, how you met, what you usually do together, and explain why you enjoy their company.",
+    "sampleAnswer": "The friend I would like to describe is someone I met in my first week at university. We ended up in the same dormitory corridor and have stayed close ever since. We usually meet for a long walk and a cheap dinner, and we almost never plan anything in advance. I enjoy their company because the conversation is honest. They will tell me when an idea is bad, and they do it without making it a big deal, which is rarer than it sounds."
+  },
+  {
+    "id": "p3-01",
+    "part": 3,
+    "topic": "Technology and learning",
+    "text": "Do you think technology has improved the way people learn?",
+    "sampleAnswer": "On balance yes, but unevenly. Access to good explanations has never been easier, so a motivated learner can go a long way on their own. The problem is that the same tools make it very easy to feel productive without actually learning anything, so the benefit depends heavily on how disciplined the learner is."
+  },
+  {
+    "id": "p3-02",
+    "part": 3,
+    "topic": "Technology and learning",
+    "text": "Should students be allowed to use AI tools for their homework?",
+    "sampleAnswer": "I would allow them, but with clear limits. Using a tool to explain a concept is not very different from asking a friend or reading a textbook. Using it to produce the finished answer turns the exercise into nothing, so the line should be drawn around what the student is supposed to be practising."
+  },
+  {
+    "id": "p3-03",
+    "part": 3,
+    "topic": "Work and skills",
+    "text": "Which skills will be most important in the future job market?",
+    "sampleAnswer": "I suspect the ability to judge information will matter more than the ability to produce it. Tools now generate plausible text faster than anyone can check it, so knowing when something is wrong becomes the scarce skill. Alongside that, being able to explain your reasoning to another person still seems hard to automate."
+  },
+  {
+    "id": "p3-04",
+    "part": 3,
+    "topic": "Work and skills",
+    "text": "Is it better to change jobs often or stay in one company for a long time?",
+    "sampleAnswer": "It depends on what the person is optimising for. Moving around broadens your view and usually raises your salary faster, but depth and trust take time to build, and those are hard to buy later. I would say staying somewhere for a few years early on, while you are still learning, is often the better trade."
+  },
+  {
+    "id": "p3-05",
+    "part": 3,
+    "topic": "Cities",
+    "text": "What are the main problems facing large cities today?",
+    "sampleAnswer": "Housing is the one that shapes everything else. When rent takes most of a salary, people move further out, commute longer and have less time, and the city becomes less mixed. Transport and air quality matter too, but they are often symptoms of the same underlying pressure on space."
+  },
+  {
+    "id": "p3-06",
+    "part": 3,
+    "topic": "Cities",
+    "text": "Do you think people will live in cities more or less in the future?",
+    "sampleAnswer": "I think more people will live in them, but less permanently. Remote work has loosened the tie between where you live and where you earn, so you see people moving between a city flat and a smaller town. The city is still where opportunity clusters, so I would not expect a big reversal any time soon."
+  },
+  {
+    "id": "p3-07",
+    "part": 3,
+    "topic": "Culture",
+    "text": "Why do some traditions disappear?",
+    "sampleAnswer": "Mostly because the practical reason for them goes away. A festival that once marked the farming calendar loses its purpose when almost nobody farms, and it survives only as a performance. Traditions also disappear when the cost of keeping them becomes too high for the people who used to carry them."
+  },
+  {
+    "id": "p3-08",
+    "part": 3,
+    "topic": "Culture",
+    "text": "Should governments spend money on protecting traditional arts?",
+    "sampleAnswer": "I think they should, within reason, because traditional arts rarely survive on ticket sales alone. The stronger argument for public money is not nostalgia but variety. A culture that only funds what is currently popular narrows its own options over time."
+  }
+]
