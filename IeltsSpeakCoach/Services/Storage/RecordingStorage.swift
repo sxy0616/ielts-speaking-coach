@@ -10,8 +10,8 @@ enum RecordingStorage {
         return directory
     }
 
-    static func newFileURL() -> URL {
-        directory.appending(path: "\(UUID().uuidString).caf")
+    static func newFileURL(extension fileExtension: String = "caf") -> URL {
+        directory.appending(path: "\(UUID().uuidString).\(fileExtension)")
     }
 
     static func url(for fileName: String) -> URL {

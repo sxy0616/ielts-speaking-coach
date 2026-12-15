@@ -21,6 +21,7 @@ final class PracticeViewModel {
     private(set) var summaryLevels: [Float] = []
     private(set) var recordedDuration: TimeInterval = 0
     private(set) var recordedURL: URL?
+    private(set) var recordedSource = "device"
     private(set) var isOvertime = false
     var errorMessage: String?
 
@@ -73,7 +74,7 @@ final class PracticeViewModel {
         recordedURL = output.url
         recordedDuration = output.duration
         elapsed = output.duration
-        summaryLevels = downsample(allLevels, to: displayBarCount)
+        summaryLevels = AudioFileAnalyzer.downsample(allLevels, to: displayBarCount)
         liveLevels = summaryLevels
         playback.load(url: output.url)
         phase = .finished
@@ -141,6 +142,7 @@ final class PracticeViewModel {
         isOvertime = false
         recordedDuration = 0
         recordedURL = nil
+        recordedSource = "device"
     }
 
     private func append(level: Float) {
@@ -184,18 +186,37 @@ final class PracticeViewModel {
         }
     }
 
-    private func downsample(_ values: [Float], to count: Int) -> [Float] {
-        guard count > 0 else { return [] }
-        guard values.count > count else { return values }
+    /// 无麦克风环境下的降级通道：把内置示例音频拷进录音目录，走与真实录音一致的展示与落库流程。
+    func useSampleRecording() {
+        guard phase == .idle || phase == .finished else { return }
 
-        let bucketSize = Double(values.count) / Double(count)
-        return (0..<count).map { index in
-            let start = Int(Double(index) * bucketSize)
-            let end = min(Int(Double(index + 1) * bucketSize), values.count)
-            guard start < end else {
-                return values[min(start, values.count - 1)]
-            }
-            return values[start..<end].max() ?? 0
+        ticker?.cancel()
+        ticker = nil
+        playback.stop()
+        resetBuffers()
+
+        guard let bundleURL = Bundle.main.url(forResource: "SampleAnswer", withExtension: "m4a") else {
+            errorMessage = "示例音频缺失，请检查 SampleAnswer.m4a 是否已加入 App 资源。"
+            return
         }
+
+        let destination = RecordingStorage.newFileURL(extension: "m4a")
+        do {
+            try FileManager.default.copyItem(at: bundleURL, to: destination)
+        } catch {
+            errorMessage = "示例音频载入失败：\(error.localizedDescription)"
+            return
+        }
+
+        let analysis = AudioFileAnalyzer.analyze(url: destination, buckets: displayBarCount)
+        liveLevels = analysis.levels
+        summaryLevels = analysis.levels
+        recordedURL = destination
+        recordedDuration = analysis.duration
+        elapsed = analysis.duration
+        recordedSource = "sample"
+        playback.load(url: destination)
+        phase = .finished
+        phaseStartedAt = nil
     }
 }

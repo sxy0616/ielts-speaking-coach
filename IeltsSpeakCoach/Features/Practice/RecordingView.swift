@@ -138,6 +138,16 @@ struct RecordingView: View {
                 .buttonStyle(.borderedProminent)
                 .controlSize(.large)
 
+                Button {
+                    viewModel.useSampleRecording()
+                    saveSession()
+                } label: {
+                    Label("使用示例录音", systemImage: "waveform")
+                        .frame(maxWidth: .infinity)
+                }
+                .buttonStyle(.bordered)
+                .controlSize(.large)
+
             case .preparing:
                 Button {
                     viewModel.skipPreparation()
@@ -193,7 +203,7 @@ struct RecordingView: View {
                 Spacer()
             }
 
-            Text("转写与三维评估将在后续阶段接入，本阶段只验证录音、波形与回放。")
+            Text("本阶段只验证录音、波形与回放。设备没有麦克风时可用「使用示例录音」走同一条流程。")
                 .font(.caption)
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
@@ -216,7 +226,8 @@ struct RecordingView: View {
             part: question.part,
             audioFileName: url.lastPathComponent,
             durationSeconds: viewModel.recordedDuration,
-            attemptIndex: previousCount + 1
+            attemptIndex: previousCount + 1,
+            source: viewModel.recordedSource
         )
         modelContext.insert(session)
         try? modelContext.save()

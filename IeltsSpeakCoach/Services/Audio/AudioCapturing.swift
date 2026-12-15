@@ -12,7 +12,7 @@ enum AudioCaptureError: LocalizedError {
     var errorDescription: String? {
         switch self {
         case .inputUnavailable:
-            return "没有检测到可用的麦克风输入，请检查模拟器的音频输入设置。"
+            return "这台设备没有可用的麦克风输入。可以先点下方的「使用示例录音」，走完整流程。"
         case .startFailed(let message):
             return "录音启动失败：\(message)"
         }
